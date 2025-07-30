@@ -4,6 +4,7 @@ public class BinarySearch {
         int target = 5;
         int ans = BS(arr,target);
         System.out.println(ans);
+	Systen.out.println("Change in code");
     }
     static int BS(int arr[], int target){
         int start = 0;
